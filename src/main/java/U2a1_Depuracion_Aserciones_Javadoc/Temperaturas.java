@@ -8,6 +8,9 @@ import java.util.Scanner;
 public class Temperaturas {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        assert esHelada(0):"0º Grados es una helada";
+        assert calcularMedia(10, 7) > 1.4 && calcularMedia(10, 7) < 1.5 : "El calculo de la media tiene que tener decimales";
+        assert nombreDia(3).equals("miércoles"):"el dia 3 es mércoles";
 
         int suma = 0;
         int maxima = -30;
@@ -80,7 +83,9 @@ public class Temperaturas {
 
     }
     public static double calcularMedia(int suma, int dias) {
-        double media = suma / dias;
+        double media = (double)(suma) / dias;
+
+
         return media;
     }
 
