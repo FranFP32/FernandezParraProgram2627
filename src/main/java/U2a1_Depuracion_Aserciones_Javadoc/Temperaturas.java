@@ -15,7 +15,6 @@ public class Temperaturas {
          * la maxima al ser 0 grados no admitia los valores cercanos a 0 como temperatura maxima
          * y devolvia 0 º
          * */
-        System.out.println(maxima);
         int diaMaxima = 0;
         int heladas = 0;
         for (int dia = 1; dia <= 7; dia++) {
