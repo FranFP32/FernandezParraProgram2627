@@ -41,7 +41,10 @@ public class Temperaturas {
                 break;
             case 3:
                 nombre = "miércoles";
-                
+                break;
+                /**
+                    en este case faltaba el break que hacia que el jueves se asignara dos veces
+                 * */
             case 4:
                 nombre = "jueves";
                 break;
