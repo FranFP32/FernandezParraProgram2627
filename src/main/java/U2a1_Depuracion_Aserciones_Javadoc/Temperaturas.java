@@ -8,6 +8,7 @@ import java.util.Scanner;
 public class Temperaturas {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+
         int suma = 0;
         int maxima = 0;
         int diaMaxima = 0;
@@ -22,6 +23,8 @@ public class Temperaturas {
                 heladas++;
             }
         }
+
+
         double media = calcularMedia(suma, 7);
         System.out.printf("Media de la semana: %.1f ºC%n", media);
         System.out.println("Máxima: " + maxima + " ºC (" + nombreDia(diaMaxima) + ")");
@@ -38,6 +41,7 @@ public class Temperaturas {
                 break;
             case 3:
                 nombre = "miércoles";
+                
             case 4:
                 nombre = "jueves";
                 break;
@@ -56,6 +60,8 @@ public class Temperaturas {
         }
         return nombre;
     }
+
+
     public static boolean esHelada(int temp) {
         return temp < 0;
     }
@@ -63,6 +69,7 @@ public class Temperaturas {
         double media = suma / dias;
         return media;
     }
+
     public static int leerEntero(Scanner sc, String mensaje, int min, int max) {
         int valor = min - 1;
         do {
