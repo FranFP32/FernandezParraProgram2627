@@ -73,7 +73,10 @@ public class Temperaturas {
 
 
     public static boolean esHelada(int temp) {
-        return temp < 0;
+        return temp <= 0;
+        /**
+         * al ser menores o iguales a 0 con 0º no debe dar flase porque a 0 º es una helada
+         * */
     }
     public static double calcularMedia(int suma, int dias) {
         double media = suma / dias;
