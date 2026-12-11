@@ -118,13 +118,18 @@ public class NaveEspacial {
         String mensaje="";
         consumo=consumo;
         double queda=this.combustible-consumo;
-        if (queda<0){
-            mensaje="No hay sopa ";
+
+        if(consumo<0&&consumo>999.99){
+            mensaje="No se puede consumir mas de lo que tiene ";
         }else{
-            if(this.combustible<0){
-                mensaje="No hay sopa";
+            if (queda<0){
+                mensaje="No hay sopa ";
             }else{
-                mensaje="Le quedan "+queda;
+                if(this.combustible<0){
+                    mensaje="No hay sopa";
+                }else{
+                    mensaje="Le quedan "+queda;
+                }
             }
         }
 
