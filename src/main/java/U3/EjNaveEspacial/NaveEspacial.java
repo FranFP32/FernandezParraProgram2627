@@ -118,11 +118,16 @@ public class NaveEspacial {
         String mensaje="";
         consumo=consumo;
         double queda=this.combustible-consumo;
-        if(queda>this.combustible){
-            mensaje="le quedan "+queda +" litros";
+        if (queda<0){
+            mensaje="No hay sopa ";
         }else{
-            mensaje="No se pueden sacar mas litros de los que hay en el deposito";
+            if(this.combustible<0){
+                mensaje="No hay sopa";
+            }else{
+                mensaje="Le quedan "+queda;
+            }
         }
+
         System.out.println(mensaje);
     }
 
