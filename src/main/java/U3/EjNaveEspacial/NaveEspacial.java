@@ -114,7 +114,7 @@ public class NaveEspacial {
 
     }
     /**Consumo a los 100*/
-    public  void consumo(double consumo) {
+    public  void consumirCombustible(double consumo) {
         String mensaje="";
         consumo=consumo;
         double queda=this.combustible-consumo;

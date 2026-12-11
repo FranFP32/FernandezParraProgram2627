@@ -20,7 +20,7 @@ public class Main {
         System.out.println(n2);
         n1.despegar(500,false);
         n1.aterrizar(true);
-        n1.consumo(100.3);
+        n1.consumirCombustible(100.3);
 
 
 
